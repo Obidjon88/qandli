@@ -5,3 +5,6 @@ gift_macaron_box=38560571 cupcakes_pink=11128671 macaron_pink=38876021 cat_all=1
 cat_cakes=22764288 builder_cake=17939220 cupcakes_berries=7015422
 (https://www.pexels.com/photo/<id>/)
 Shriftlar: Lobster Two (OFL), Satisfy (Apache 2.0), DM Serif Display (OFL), Poppins (OFL).
+2-to'plam (Pexels): theme_space=18127556 theme_dino=25559070 theme_cars=32370608 theme_princess=31482552
+theme_minimal=38258846 theme_flowers=433527 theme_premium=41041804 theme_jubilee=30877409 theme_wedding=29051739
+theme_anniversary=38595765 cake_chocolate=5140055 cake_red_velvet_whole=8104140 bg_flowers=40158836 (xiralashtirilgan)
