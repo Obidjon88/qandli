@@ -1,0 +1,7 @@
+Rasmlar: Pexels (pexels.com) - Pexels litsenziyasi: shaxsiy va tijoriy foydalanish bepul, muallifni ko'rsatish shart emas.
+hero_drip_cake=18613267 cake_red_velvet=38774006 cake_medovik=30254427 cake_napoleon=19469281
+macaron_pistachio=36496724 tart_raspberry=40771148 chocolate_dark=4113347 cheesecake=1126359
+gift_macaron_box=38560571 cupcakes_pink=11128671 macaron_pink=38876021 cat_all=19651306
+cat_cakes=22764288 builder_cake=17939220 cupcakes_berries=7015422
+(https://www.pexels.com/photo/<id>/)
+Shriftlar: Lobster Two (OFL), Satisfy (Apache 2.0), DM Serif Display (OFL), Poppins (OFL).
